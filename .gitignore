@@ -1,6 +1,18 @@
 # 依存関係
 node_modules/
 
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
 # ビルド成果物
 dist/
 dist-ssr/
