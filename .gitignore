@@ -1,1 +1,45 @@
+# 依存関係
+node_modules/
+
+# ビルド成果物
+dist/
+dist-ssr/
+build/
+*.tsbuildinfo
+
+# 環境変数・秘密情報（.env.example はコミットする）
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# テスト
+coverage/
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+
+# キャッシュ
+.cache/
+.vite/
+.eslintcache
+
+# ログ
+logs/
+*.log
+
+# エディタ
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code の個人用設定
 CLAUDE.local.md
+.claude/settings.local.json
