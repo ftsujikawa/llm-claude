@@ -4,7 +4,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 現在の状態
 
-- アプリケーションコードは未作成。ビルド・lint・テストのコマンドはまだ存在しない（`package.json` 追加時にここへ記載）
+- TaskFlow 本体のコードは未作成。ビルド・lint・テストのコマンドはまだ存在しない（`package.json` 追加時にここへ記載）
+- `agentic-rag-tutorial/` と `src/` は Python の学習用コードで、TaskFlow 本体ではない。以下の技術スタックとコーディング規約（camelCase など）は適用しない
+- `agentic-rag-tutorial/simple_agentic_rag.py` は `langgraph` が必要で、カレントディレクトリ以下を検索する。`.venv` を検索しないよう、このフォルダ内で実行する: `cd agentic-rag-tutorial && python simple_agentic_rag.py`（`.venv` を有効化しておく）
+- `agentic-rag-tutorial/claude_code_agentic_search.py` は標準ライブラリのみで動き、`CLAUDE.md` の全文に含まれる技術名（React、TypeScript、Node.js、Python）で検索対象を決める
 - `.claude/agents/` にあるのは `frontend.md` のみ。`backend.md`、`devops.md`、`docs/` は未作成
 - `.claude/hooks/user-prompt-submit.sh` はプロンプト内のキーワードに応じて `.claude/agents/` と `docs/` の関連ファイルをコンテキストに追加する（`.claude/settings.json` で登録、`jq` が必要、未作成のファイルはスキップ）
 
